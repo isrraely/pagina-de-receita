@@ -5,3 +5,7 @@
     --surface-color: #F0E8C2;
     --background-color: #573824;
 }
+
+#page img {
+    width: 100%;
+}
